@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rasya Aditya — Portfolio</title>
+  <link rel="stylesheet" href="edit.css" />
+</head>
+<body>
+  <!-- Canvas untuk background animasi bintang/partikel -->
+  <canvas id="bgCanvas"></canvas>
+
+  <header class="topbar">
+    <div class="logo">Rasya<span class="dot">.</span></div>
+    <nav>
+      <button class="nav-btn" data-target="about">About</button>
+      <button class="nav-btn" data-target="projects">Projects</button>
+      <button class="nav-btn" data-target="contact">Contact</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Seksi kiri: kartu profil -->
+    <section class="profile-card" id="about">
+      <div class="avatar-wrap">
+        <div class="avatar-frame">
+          <img id="profilePic" src="WhatsApp Images 2025-08-27 at 15.38.43_c185edca.jpg" alt="Foto Rasya">
+        </div>
+        <div class="planet small"></div>
+        <div class="planet big"></div>
+      </div>
+
+      <div class="info">
+        <h1 contenteditable="true" id="nameField" class="editable">Rasya Aditya Arraz</h1>
+        <p class="meta">
+          <span contenteditable="true" id="placeField" class="editable">Tangerang</span> ·
+          <span contenteditable="true" id="dateField" class="editable">11 February 2007</span>
+        </p>
+
+        <div class="bio-block">
+          <h3>Bio</h3>
+          <p contenteditable="true" id="bioField" class="editable long">
+            Halo! Aku Rasya Aditya Arraz — pelajar yang tertarik sama coding, desain, dan teknologi. Aku suka bereksperimen
+            membuat proyek frontend yang rapi dan interaktif. Saat ini aku lagi fokus belajar HTML, CSS, dan JavaScript
+            untuk bikin portfolio keren. Selain itu aku suka baca referensi UI/UX, desain grafis sederhana, dan belajar
+            algoritma dasar agar logic coding makin kuat. Aku percaya karya kecil yang terus diperbaiki akan jadi besar.
+          </p>
+        </div>
+
+        <div class="controls">
+          <button id="saveBtn" class="btn">Simpan perubahan</button>
+          <label class="btn filebtn">
+            Ganti Foto
+            <input id="fileInput" type="file" accept="image/*" />
+          </label>
+        </div>
+
+        <div class="quick-text">
+          <p class="hint">Klik teks untuk mengedit — lalu tekan "Simpan perubahan".</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seksi kanan: konten portofolio / proyek -->
+    <section class="content" id="projects">
+      <div class="card">
+        <h2>Proyek & Portofolio</h2>
+        <div class="project-list" id="projectList">
+          <!-- contoh project statis; kamu bisa tambahkan lewat HTML -->
+          <article class="project">
+            <h4>FullStuck Dev</h4>
+            <p> [Membuat website joki], [membuat web portofolio], [wembuat chatbot fulstuck api]</p>
+            <div class="tags"><span>#HTML</span><span>#CSS</span><span>#JavaScript</span><span>#python</span><span>#PHP</span></div>
+          </article>
+
+          <article class="project">
+            <h4>Games And AI</h4>
+            <p>[APLIKASI LIST BARANG], [KALKULATOR], [PREDIKSI HUJAN], [CHATBOT SEPERTI CHATGPT], [MINIGAMES KUKUREGOA], [MINIGAMES TEBAK ANGKA], [CEK STATUS PELAJAR]</p>
+            <div class="tags"><span>#Game</span><span>#JS</span><span>#PHP</span><SPAn>#python</SPAn><span>#node.js</span><span>lavarage</span><span>django</span><span>#reach.js</span></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="card" id="contact">
+        <h2>Contact</h2>
+        <p>Chat aku di sini 
+            [  0821 1494 3075  ]
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© <span id="footerName">Rasya Aditya</span> — Designed with ✨ galaxy vibes</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
